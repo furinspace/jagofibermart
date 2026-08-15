@@ -1,0 +1,6 @@
+{
+  "name": "Jago Fiber Command Center & Mold Marketplace",
+  "description": "Marketplace B2B cetakan fiber/resin & roster beton Kediri. Fitur kalkulator cetakan, tracking PO 5 tahap, dan Admin Command Center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
